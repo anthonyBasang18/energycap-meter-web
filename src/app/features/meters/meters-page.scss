@@ -1,0 +1,21 @@
+.meters-layout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 24px;
+  height: calc(100vh - 120px);
+}
+
+.meters-list mat-card {
+  height: 100%;
+}
+
+.meter-detail mat-card {
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .meters-layout {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+}

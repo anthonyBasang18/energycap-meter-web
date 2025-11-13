@@ -1,0 +1,11 @@
+{
+  "/proxy": {
+    "target": "https://develop.energycap.com",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/proxy": ""
+    }
+  }
+}

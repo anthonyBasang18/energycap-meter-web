@@ -1,0 +1,22 @@
+<div class="meters-layout">
+  <div class="meters-list">
+    <mat-card>
+      <mat-card-header>
+        <mat-card-title>Meters</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <app-meters-list></app-meters-list>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  @if (meterService.selectedMeter()) {
+    <div class="meter-detail">
+      <mat-card>
+        <mat-card-content>
+          <app-meter-detail></app-meter-detail>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  }
+</div>

@@ -54,6 +54,27 @@ ng e2e
 
 Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
+## Environment Configuration
+
+The application uses a proxy configuration to handle CORS issues when connecting to the EnergyCAP API. 
+
+### Environment Setup
+
+Create or update your environment file with:
+
+```typescript
+export const environment = {
+  apiBaseUrl: '/proxy/api/v3', "Note: '/proxy' depends on your proxy.conf.json"
+  energyCapApiKey: ''
+};
+```
+
+### Proxy Configuration
+
+The `apiBaseUrl` uses `/proxy/api/v3` which is configured in `proxy.conf.json` to redirect API calls and avoid CORS errors during development. This allows the Angular dev server to proxy requests to the actual API endpoint.
+
+**Note:** The API key shown above is for development/testing purposes only.
+
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
